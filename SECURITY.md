@@ -4,7 +4,7 @@
 
 Heb je een beveiligingsprobleem gevonden in een van onze applicaties? Meld dit dan **niet** via een openbaar issue.
 
-Stuur een e-mail naar **security@maaktechniek.nl** met:
+Stuur een e-mail naar **developer@maaktechniek.nl** met:
 
 - Om welke applicatie of repository het gaat
 - Een omschrijving van het probleem
