@@ -1,37 +1,24 @@
 # MAAK Techniek & Proces
 
-Wij helpen productiebedrijven hun onderhoud en processen slimmer in te richten. Van onderhoudsengineering en SAP-data tot projectleiding en procesautomatisering.
+Wij helpen industriële bedrijven om grip te krijgen op hun onderhoud. Vanuit Groningen combineren we kennis van techniek, onderhoud en data met onze eigen tools.
 
 ## Wat we doen
 
-- Onderhoudsengineering en werkvoorbereiding
-- Inrichting en opschoning van onderhoudsdata (SAP PM, Ultimo)
-- Projectleiding bij technische projecten
-- Procesautomatisering en maatwerkapplicaties
+- **Onderhoud en asset management:** van onderhoudsstrategie tot uitvoering en verbetering
+- **Onderhoudssystemen:** inrichten en verbeteren van systemen zoals Ultimo en SAP
+- **Analyse:** risico's en storingen in kaart brengen, bijvoorbeeld met FMECA
+- **Eigen tools:** oplossingen die planning, voorraad en onderhoudsdata eenvoudiger maken
 
-## Waar we nu aan bouwen
+## Wat je hier vindt
 
-- **Planning van revisies en stilstanden:** SAP-orders, deelsystemen en vergunningen samenbrengen in één planning die je kunt bijsturen en volgen
-- **Onderhoudsdata met AI en menselijke controle:** stuklijsten (BOM's) per functionele plaats voorstellen vanuit handleidingen en tekeningen, en assetgegevens uit foto's halen voor SAP en Ultimo. De engineer controleert, de tool doet het zoekwerk
-- **Voorraad en magazijn:** een voorraadapp met labels scannen op de telefoon
-- **Dashboards en interne tools:** een live dashboard op basis van monday.com en een interne toolbox voor apps, scripts en kennis
-- **Automatisering:** offertes automatisch genereren en SAP-uploads via Power Automate
+Onze projecten op GitHub zijn privé, omdat we ze voor klanten of intern gebruik bouwen. We publiceren geen open source.
 
-## Hoe we werken
+## Beveiligingsprobleem gevonden?
 
-- Webapps in Next.js en TypeScript, met PostgreSQL, in onze eigen huisstijl
-- Python (FastAPI) voor data-, AI- en automatiseringstools
-- Alles draait in Docker en wordt gehost via Dokploy
-- Elke wijziging gaat via een pull request en wordt gereviewd
-
-## Over deze GitHub
-
-Hier ontwikkelen we interne tools en applicaties voor MAAK en onze klanten. De meeste repositories zijn privé.
-
-Een beveiligingsprobleem gevonden? Lees dan eerst ons [beveiligingsbeleid](https://github.com/MAAK-Techniek/.github/blob/main/SECURITY.md).
+Maak er geen openbaar issue van, maar mail naar [developer@maaktechniek.nl](mailto:developer@maaktechniek.nl). Vermeld om welk project het gaat en hoe we het kunnen nagaan.
 
 ## Contact
 
-🌐 [maaktechniek.nl](https://maaktechniek.nl)
-✉️ info@maaktechniek.nl
-📍 Groningen
+- Website: [maaktechniek.nl](https://maaktechniek.nl)
+- E-mail: [info@maaktechniek.nl](mailto:info@maaktechniek.nl)
+- LinkedIn: [MAAK Techniek](https://nl.linkedin.com/company/maaktechniek)

@@ -24,7 +24,7 @@ body:
     id: gebruikers
     attributes:
       label: Voor wie is dit?
-      placeholder: bijv. planners, monteurs, klant RWE, intern MAAK
+      placeholder: bijv. planners, monteurs, klant, intern MAAK
 
   - type: dropdown
     id: prioriteit
